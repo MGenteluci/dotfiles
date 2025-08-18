@@ -1,5 +1,5 @@
 .PHONY: all
-all: bashrc i3 i3status
+all: bashrc profile i3 i3status
 
 bashrc:
 	rm -f $$HOME/.bashrc
@@ -28,3 +28,7 @@ k9s.hotkeys:
 k9s.aliases:
 	rm -f $$HOME/.config/k9s/aliases.yaml
 	ln -s $$PWD/.config/k9s/aliases.yaml $$HOME/.config/k9s/aliases.yaml
+
+k9s.plugins:
+	rm -f $$HOME/.config/k9s/plugins.yaml
+	ln -s $$PWD/.config/k9s/plugins.yaml $$HOME/.config/k9s/plugins.yaml
