@@ -104,17 +104,13 @@ if ! shopt -oq posix; then
   fi
 fi
 
-. "$HOME/.asdf/asdf.sh"
-
 alias bashrc='code ~/.bashrc'
 
-export GOPATH=$(asdf where golang)/packages
-export GOROOT=$(asdf where golang)/go
+. "$HOME/.asdf/asdf.sh"
+. "$HOME/.asdf/completions/asdf.bash"
+. ~/.asdf/plugins/java/set-java-home.bash
+
 export PATH=$PATH:$HOME/dotfiles/bin
-export PATH=$PATH:$HOME/.asdf/shims
 export PATH=$PATH:$HOME/git/hydra/hydra-pdv/scripts
-export PATH="${PATH}:$(go env GOPATH)/bin"
 
 export KUBECONFIG=$HOME/.kube/config
-
-. ~/.asdf/plugins/java/set-java-home.bash

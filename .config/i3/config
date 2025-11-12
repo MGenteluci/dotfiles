@@ -190,7 +190,7 @@ assign [class="Gnome-terminal"] $ws3
 assign [class="teams-for-linux"] $ws4
 assign [class="obsidian"] $ws5
 assign [class="bruno"] $ws5
-assign [class="microsoft-azurevpnclient"] $ws9
+assign [class="Microsoft-azurevpnclient"] $ws9
 
 for_window [workspace=$ws2] layout stacked
 for_window [floating] move absolute position center
@@ -198,7 +198,7 @@ for_window [floating] move absolute position center
 exec firefox
 exec code
 exec gnome-terminal
-exec microsoft-azurevpnclient
+exec Microsoft-azurevpnclient
 exec "setxkbmap -model abnt2 -layout br"
 
 bindsym Print exec "flameshot gui"
