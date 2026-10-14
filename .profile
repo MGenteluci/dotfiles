@@ -31,3 +31,8 @@ if [ -d "$HOME/dotfiles/bin" ] ; then
 fi
 
 . "$HOME/.cargo/env"
+
+export XDG_SESSION_TYPE=x11
+
+# Added by Antigravity CLI installer
+export PATH="/home/mgenteluci/.local/bin:$PATH"

@@ -110,7 +110,16 @@ alias bashrc='code ~/.bashrc'
 . "$HOME/.asdf/completions/asdf.bash"
 . ~/.asdf/plugins/java/set-java-home.bash
 
+export KUBE_EDITOR='code --wait'
+
 export PATH=$PATH:$HOME/dotfiles/bin
 export PATH=$PATH:$HOME/git/hydra/hydra-pdv/scripts
+export PATH=$PATH:$HOME/flutter/flutter/bin
+export PATH=$PATH:$HOME/platform-tools
 
 export KUBECONFIG=$HOME/.kube/config
+
+# >>> grok installer >>>
+export PATH="$HOME/.grok/bin:$PATH"
+[[ -r "$HOME/.grok/completions/bash/grok.bash" ]] && source "$HOME/.grok/completions/bash/grok.bash"
+# <<< grok installer <<<

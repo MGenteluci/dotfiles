@@ -1,0 +1,13 @@
+#!/bin/bash
+
+docker run -d --name=AgentDVR \
+    -e PUID=1000 \
+    -e PGID=1000 \
+    -e TZ=America/Sao_Paulo \
+    -p 8090:8090 \
+    -p 3478:3478/udp \
+    -p 50000-50010:50000-50010/udp \
+    -v $HOME/agentdvr/config/:/AgentDVR/Media/XML/ \
+    -v $HOME/agentdvr/media/:/AgentDVR/Media/WebServerRoot/Media/ \
+    -v $HOME/agentdvr/commands:/AgentDVR/Commands/ \
+    --restart unless-stopped mekayelanik/ispyagentdvr:5.7.6.0
