@@ -105,6 +105,7 @@ if ! shopt -oq posix; then
 fi
 
 alias bashrc='code ~/.bashrc'
+alias jellyfin='docker compose -f /home/mgenteluci/dotfiles/composes/jellyfin.yaml up -d'
 
 . "$HOME/.asdf/asdf.sh"
 . "$HOME/.asdf/completions/asdf.bash"
