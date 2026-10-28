@@ -187,6 +187,7 @@ bindsym $mod+q exec i3lock --show-failed-attempts --color=121212
 
 assign [class="firefox"] $ws1
 assign [class="code"] $ws2
+assign [class="com.microsoft.VSCode"] $ws2
 assign [class="jetbrains-idea-ce"] $ws2
 assign [class="Gnome-terminal"] $ws3
 assign [class="teams-for-linux"] $ws4
@@ -200,12 +201,13 @@ for_window [floating] move absolute position center
 exec firefox
 exec code
 exec gnome-terminal
-exec Microsoft-azurevpnclient
 exec "setxkbmap -model abnt2 -layout br"
 
 bindsym Print exec "flameshot gui"
 
 bindsym F4 exec --no-startup-id pactl set-source-mute @DEFAULT_SOURCE@ toggle && $refresh_i3status
+
+exec --no-startup-id xrandr --output eDP-1 --gamma 1.0:1.0:0.9 --brightness 0.9
 
 exec_always "xset -dpms"
 exec_always "xset s off"

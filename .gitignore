@@ -2,3 +2,4 @@ bin/greprabbit
 bin/klogin
 tmp/
 composes/etc-pihole
+*.kdbx

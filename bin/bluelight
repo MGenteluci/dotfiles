@@ -1,0 +1,9 @@
+#!/bin/bash
+
+toggle=$1
+
+if [ "$toggle" = 'on' ]; then
+    xrandr --output eDP-1 --gamma 1.0:1.0:1.0 --brightness 1
+else
+    xrandr --output eDP-1 --gamma 1.0:1.0:0.9 --brightness 0.9
+fi
