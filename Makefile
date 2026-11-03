@@ -33,6 +33,6 @@ k9s.plugins:
 	rm -f $$HOME/.config/k9s/plugins.yaml
 	ln -s $$PWD/.config/k9s/plugins.yaml $$HOME/.config/k9s/plugins.yaml
 
-redshift:
-	rm -f $$HOME/.config/redshift.conf
-	ln -s $$PWD/.config/redshift.conf $$HOME/.config/redshift.conf
+teams:
+	rm -f $$HOME/snap/teams-for-linux/current/.config/teams-for-linux/config.json
+	ln -s $$PWD/.config/teams-for-linux/config.json $$HOME/snap/teams-for-linux/current/.config/teams-for-linux/config.json
