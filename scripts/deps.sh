@@ -1,9 +1,8 @@
-#!/usr/bin/env bash
-set -euo pipefall
+#!/bin/bash
 
 apt_packages=(
     ca-certificates curl gnupg git wget build-essential
-    xclip i3 flameshot duns
+    xclip i3 flameshot dunst
 )
 
 snap_packages=(
