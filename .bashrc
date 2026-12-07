@@ -66,7 +66,7 @@ prompt_k8s(){
 }
 
 if [ "$color_prompt" = yes ]; then
-    PS1='${debian_chroot:+($debian_chroot)}\[\033[1;96m\]\w\[\033[00m\] \[\033[1;92m\]$(parse_git_branch)\[\033[00m\] \[\033[1;91m\]$(prompt_k8s)\[\033[00m\] $ '
+    PS1='${debian_chroot:+($debian_chroot)}\[\033[0;36m\]\w\[\033[00m\] \[\033[0;32m\]$(parse_git_branch)\[\033[00m\] \[\033[0;33m\]$(prompt_k8s)\[\033[00m\] $ '
 else
     PS1='${debian_chroot:+($debian_chroot)}\u@\h:\w$(parse_git_branch) \$ '
 fi
@@ -119,8 +119,3 @@ export PATH=$PATH:$HOME/flutter/flutter/bin
 export PATH=$PATH:$HOME/platform-tools
 
 export KUBECONFIG=$HOME/.kube/config
-
-# >>> grok installer >>>
-export PATH="$HOME/.grok/bin:$PATH"
-[[ -r "$HOME/.grok/completions/bash/grok.bash" ]] && source "$HOME/.grok/completions/bash/grok.bash"
-# <<< grok installer <<<

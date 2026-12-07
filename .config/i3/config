@@ -196,6 +196,7 @@ assign [class="bruno"] $ws5
 assign [class="Microsoft-azurevpnclient"] $ws9
 
 for_window [workspace=$ws2] layout stacked
+for_window [workspace=$ws4] layout stacked
 for_window [floating] move absolute position center
 
 exec firefox
@@ -207,7 +208,7 @@ bindsym Print exec "flameshot gui"
 
 bindsym F4 exec --no-startup-id wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle && $refresh_i3status
 
-exec --no-startup-id xrandr --output eDP-1 --gamma 1.0:1.0:0.9 --brightness 0.9
+exec --no-startup-id xrandr --output eDP-1 --gamma 1.0:1.0:0.8 --brightness 0.8
 
 exec_always "xset -dpms"
 exec_always "xset s off"

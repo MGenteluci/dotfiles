@@ -1,5 +1,5 @@
 .PHONY: all
-all: bashrc profile i3 i3status
+all: bashrc profile i3 i3status dunst
 
 bashrc:
 	rm -f $$HOME/.bashrc
@@ -16,6 +16,10 @@ i3:
 i3status:
 	rm -f $$HOME/.config/i3status/config
 	ln -s $$PWD/.config/i3status/config $$HOME/.config/i3status/config
+
+dunst:
+	rm -f $$HOME/.config/dunst/dunstrc
+	ln -s $$PWD/.config/dunst/dunstrc $$HOME/.config/dunst/dunstrc
 
 k9s.views:
 	rm -f $$HOME/.config/k9s/views.yaml

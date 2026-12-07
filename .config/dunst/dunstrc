@@ -1,0 +1,3 @@
+[global]
+    browser = /usr/bin/xdg-open
+    mouse_left_click = open_url, close_current
